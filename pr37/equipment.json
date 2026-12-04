@@ -1,0 +1,52 @@
+[
+  {
+    "Id": 1,
+    "Title": "Meta Quest 3",
+    "Category": "VR",
+    "SerialNumber": "VR-001",
+    "PricePerDay": 1200,
+    "IsRented": false,
+    "Renter": "",
+    "RentalDays": 0
+  },
+  {
+    "Id": 2,
+    "Title": "Msdfgh",
+    "Category": "abc",
+    "SerialNumber": "vg-123",
+    "PricePerDay": 666,
+    "IsRented": false,
+    "Renter": "",
+    "RentalDays": 2
+  },
+  {
+    "Id": 3,
+    "Title": "asd",
+    "Category": "qwe",
+    "SerialNumber": "23",
+    "PricePerDay": 1200,
+    "IsRented": false,
+    "Renter": "var",
+    "RentalDays": 0
+  },
+  {
+    "Id": 4,
+    "Title": "zxc",
+    "Category": "vbn",
+    "SerialNumber": "zxc-123",
+    "PricePerDay": 321,
+    "IsRented": true,
+    "Renter": "",
+    "RentalDays": 0
+  },
+  {
+    "Id": 5,
+    "Title": "days",
+    "Category": "week",
+    "SerialNumber": "vk-123",
+    "PricePerDay": 4222,
+    "IsRented": true,
+    "Renter": "asd",
+    "RentalDays": 21
+  }
+]
